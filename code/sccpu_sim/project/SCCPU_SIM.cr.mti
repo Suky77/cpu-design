@@ -1,0 +1,94 @@
+C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/imm.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/imm.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module imm
+
+Top level modules:
+	imm
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/mux_2.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/mux_2.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module mux_2
+
+Top level modules:
+	mux_2
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/pc.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/pc.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module pc
+
+Top level modules:
+	pc
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/controller.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/controller.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module controller
+
+Top level modules:
+	controller
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/mux_3.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/mux_3.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module mux_3
+
+Top level modules:
+	mux_3
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/id.v {2 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/id.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module id
+** Warning: C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/id.v(18): (vlog-2283) Extra semicolon in $unit (global) scope.
+
+
+Top level modules:
+	id
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/rf.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/rf.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module rf
+
+Top level modules:
+	rf
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/imem.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/imem.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module imem
+
+Top level modules:
+	imem
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/npc.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/npc.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module npc
+
+Top level modules:
+	npc
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/alu.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/alu.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module alu
+
+Top level modules:
+	alu
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/dmem.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/dmem.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module dmem
+
+Top level modules:
+	dmem
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/cpu.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/cpu.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module cpu
+
+Top level modules:
+	cpu
+
+} {} {}} C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/testbench.v {1 {vlog -work work -vopt C:/Users/17243/Desktop/CPU-design/code/sccpu_sim/project/testbench.v
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module testbench
+
+Top level modules:
+	testbench
+
+} {} {}}

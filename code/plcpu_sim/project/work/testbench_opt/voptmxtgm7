@@ -1,0 +1,378 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\17243\Desktop\CPU-design\code\plcpu_sim\project
+vadd_pc
+IC359c8:^zmMi4kJejZfSJ3
+VgK9:NP3I;jf_JD0Z4]4RJ2
+Z1 dC:\Users\17243\Desktop\CPU-design\code\plcpu_sim\project
+w1779460888
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/add_pc.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/add_pc.v
+L0 1
+Z2 OL;L;10.1c;51
+r1
+31
+Z3 o-work work -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+!s100 L40e`9kFZa6Sk5T^TYD<[1
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/add_pc.v|
+!s108 1779885467.171000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/add_pc.v|
+!i10b 1
+!s85 0
+valu
+IPTa6@b_S;caR5=1L1<g`e0
+VSA9N>HnIljVKkVnaQD[]=0
+R1
+w1779278796
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/alu.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/alu.v
+L0 1
+R2
+r1
+31
+R3
+!s100 T2g5M6:@hjSJ90gCJAjHo2
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/alu.v|
+!s108 1779885467.257000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/alu.v|
+!i10b 1
+!s85 0
+vcontroller
+IGY<^Xgb`EokQ=MPk1_Jgi1
+VZHHO^:g>XF[U9F_loBgCH1
+R1
+w1779461697
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/controller.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/controller.v
+L0 1
+R2
+r1
+31
+R3
+!s100 YR4[eKJZ>WNJA<J<5F>]12
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/controller.v|
+!s108 1779885467.342000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/controller.v|
+!i10b 1
+!s85 0
+vcpu
+Ig5^ilfK65k02ATOHm5H6D0
+VdMGOioInc<bWk5>E=bA;T2
+R1
+w1779462209
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/cpu.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/cpu.v
+L0 3
+R2
+r1
+31
+R3
+!s100 4M?ddbVEL;b3`8NDbdU[50
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/cpu.v|
+!s108 1779885467.431000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/cpu.v|
+!i10b 1
+!s85 0
+vdmem
+I@zgKjo5VJVndo@_h?=fQI1
+VD3GUASZefSfKec7Ebg?F_1
+R1
+w1779462480
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/dmem.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/dmem.v
+L0 1
+R2
+r1
+31
+R3
+!s100 omR:W8AOW6G>SbEiU:8dP1
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/dmem.v|
+!s108 1779885467.518000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/dmem.v|
+!i10b 1
+!s85 0
+vex_me
+IcPlTRCk`^2=?5P:D<^NZ]3
+V7_Di;jeR0`6J>Qgm5znll2
+R1
+w1779462786
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/ex_me.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/ex_me.v
+L0 1
+R2
+r1
+31
+R3
+!s100 i_I8YWBNN^^e`CjT6Ph@Y1
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/ex_me.v|
+!s108 1779885467.607000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/ex_me.v|
+!i10b 1
+!s85 0
+vforwarding
+IX4EFCl:3TWLVF1MOQK3^D3
+VNJ[0=G=M_3d1>Ec^a@NRU3
+R1
+w1779460457
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/forwarding.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/forwarding.v
+L0 1
+R2
+r1
+31
+R3
+!s100 3CC65=F=A@Fo:Wa<[5^7a3
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/forwarding.v|
+!s108 1779885467.694000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/forwarding.v|
+!i10b 1
+!s85 0
+vhazard_detection
+Ic8Vo7Kod<<hLA5KNThAWz3
+V^GD1316D^IM99cVGD:gWJ0
+R1
+w1779460513
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/hazard_detection.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/hazard_detection.v
+L0 1
+R2
+r1
+31
+R3
+!s100 C8`8;^kK1lMdnmL^58d;O1
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/hazard_detection.v|
+!s108 1779885467.781000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/hazard_detection.v|
+!i10b 1
+!s85 0
+vid
+Ikcl9mz4FVZlf28kWndcj<2
+V54?E8KAEAQ>Y0OnfZCYNS3
+R1
+w1779462031
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/id.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/id.v
+L0 2
+R2
+r1
+31
+R3
+!s100 ?1E2S9zMQ8JPbb>Glnial1
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/id.v|
+!s108 1779885467.869000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/id.v|
+!i10b 1
+!s85 0
+vid_ex
+IXhBHPnZSaVQc9OQd6oNB00
+Ve5;L6ZT>Se`jeFEC`R9dg3
+R1
+w1779462773
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/id_ex.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/id_ex.v
+L0 1
+R2
+r1
+31
+R3
+!s100 1d5n5J0bR2===k?T?M?5O1
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/id_ex.v|
+!s108 1779885467.963000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/id_ex.v|
+!i10b 1
+!s85 0
+vif_id
+I][n?IBa2B?DDB?U85CcBH3
+Vk1aDfbk[X?<aBAPcaPdg<0
+R1
+w1779462044
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/if_id.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/if_id.v
+L0 1
+R2
+r1
+31
+R3
+!s100 GK_g=hBiT:l[HcgSl;5dQ2
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/if_id.v|
+!s108 1779885468.051000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/if_id.v|
+!i10b 1
+!s85 0
+vimem
+I^e=107TDn0LfilN1O<>DR3
+VU9<:RCmj6c>Q4<[nAhdHo3
+R1
+w1779615094
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/imem.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/imem.v
+L0 3
+R2
+r1
+31
+R3
+!s100 Vi55_IM54:B@zT^bOKo@:2
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/imem.v|
+!s108 1779885468.138000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/imem.v|
+!i10b 1
+!s85 0
+vimm
+ILkPATM8NGCzCI[5k><mf?2
+VX1Z=22z@=A;3m[mkEMQ6P3
+R1
+w1779462087
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/imm.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/imm.v
+L0 1
+R2
+r1
+31
+R3
+!s100 LJ2ne``YVbfm4ocjYenCd2
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/imm.v|
+!s108 1779885468.256000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/imm.v|
+!i10b 1
+!s85 0
+vme_wb
+IzQa<`j@b>^;i<5_V22IE32
+Vg<PRAXP>MAzYSiY7@C0Lf3
+R1
+w1779462150
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/me_wb.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/me_wb.v
+L0 1
+R2
+r1
+31
+R3
+!s100 BDn_B9j]=TN6S@iMzgmKM1
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/me_wb.v|
+!s108 1779885468.366000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/me_wb.v|
+!i10b 1
+!s85 0
+vmux_2
+IoC1=X`@gEd]FfWj^Qd]`80
+VOE5jA`L^]fDoYU2h_UGii3
+R1
+w1779081491
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/mux_2.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/mux_2.v
+L0 1
+R2
+r1
+31
+R3
+!s100 BzT?X<jmaRM39DmO>e30M3
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/mux_2.v|
+!s108 1779885468.475000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/mux_2.v|
+!i10b 1
+!s85 0
+vmux_3
+I?HJg[joA7^Xoj3ZWAc=zA0
+VA;Z^D?M<@V1c9iMm3:Qc93
+R1
+w1779462162
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/mux_3.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/mux_3.v
+L0 1
+R2
+r1
+31
+R3
+!s100 2DgzoM[FBTUGG7^3YhF`^0
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/mux_3.v|
+!s108 1779885468.585000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/mux_3.v|
+!i10b 1
+!s85 0
+vnpc
+IZWkoT5mm]HYE]PhX5?]GV0
+VV5^G41Q^]8XjWF2A`nkL20
+R1
+w1779459093
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/npc.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/npc.v
+L0 1
+R2
+r1
+31
+R3
+!s100 zGnC80QciEoN>I94EDO=`0
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/npc.v|
+!s108 1779885468.691000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/npc.v|
+!i10b 1
+!s85 0
+vpc
+IbcQ98OmIoBK^BhhecJ[L11
+VVnWAi:6Sh]DhHKFB2znIf2
+R1
+w1779456911
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/pc.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/pc.v
+L0 1
+R2
+r1
+31
+R3
+!s100 `?=oeVO_6:6ICdYR6FHD>1
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/pc.v|
+!s108 1779885468.800000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/pc.v|
+!i10b 1
+!s85 0
+vrf
+Ih@WPSjo9WUBV=ElZBUlW63
+VQLLFJlo;`6ZQN[lkY6S@c0
+R1
+w1779462217
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/rf.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/rf.v
+L0 1
+R2
+r1
+31
+R3
+!s100 =Y^L0<[9E84dfOB^K`TM32
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/rf.v|
+!s108 1779885468.907000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/rf.v|
+!i10b 1
+!s85 0
+vtestbench
+IJGmN4HVG<2d:fnNi8jge21
+VhGfW:390DM[oDMzegDH9`2
+R1
+w1779460068
+8C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/testbench.v
+FC:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/testbench.v
+L0 3
+R2
+r1
+31
+R3
+!s100 WZ4ANhkZN@@Zm?NY93IhI2
+!s90 -reportprogress|300|-work|work|-vopt|C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/testbench.v|
+!i10b 1
+!s85 0
+!s108 1779885469.017000
+!s107 C:/Users/17243/Desktop/CPU-design/code/plcpu_sim/project/testbench.v|
+Ttestbench_opt
+Vd33XV[Rd>d=Gf0J_DBd8Z1
+Z4 04 9 4 work testbench fast 0
+o+acc -noduplicatemsg
+ntestbench_opt
+Z5 OL;O;10.1c;51
+Ttestbench_opt_dbg
+VW@R5KRK[^jE^keXL[N^6d2
+R4
+o+acc -debugdb -pa_clean
+ntestbench_opt_dbg
+R5
+R1

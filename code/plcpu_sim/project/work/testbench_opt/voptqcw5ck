@@ -1,0 +1,40 @@
+library verilog;
+use verilog.vl_types.all;
+entity id_ex is
+    port(
+        clk             : in     vl_logic;
+        rst             : in     vl_logic;
+        pause           : in     vl_logic;
+        flush           : in     vl_logic;
+        id_aluOut_WB_memOut: in     vl_logic;
+        id_rs1Data_EX_PC: in     vl_logic;
+        id_writeReg     : in     vl_logic;
+        id_rs2Data_EX_imm32_4: in     vl_logic_vector(1 downto 0);
+        id_writeMem     : in     vl_logic_vector(1 downto 0);
+        id_PCSrc        : in     vl_logic_vector(1 downto 0);
+        id_readMem      : in     vl_logic_vector(2 downto 0);
+        id_aluc         : in     vl_logic_vector(4 downto 0);
+        id_rd           : in     vl_logic_vector(4 downto 0);
+        id_rs1          : in     vl_logic_vector(4 downto 0);
+        id_rs2          : in     vl_logic_vector(4 downto 0);
+        id_pc           : in     vl_logic_vector(31 downto 0);
+        id_rs1Data      : in     vl_logic_vector(31 downto 0);
+        id_rs2Data      : in     vl_logic_vector(31 downto 0);
+        id_imm32        : in     vl_logic_vector(31 downto 0);
+        ex_aluOut_WB_memOut: out    vl_logic;
+        ex_rs1Data_EX_PC: out    vl_logic;
+        ex_writeReg     : out    vl_logic;
+        ex_rs2Data_EX_imm32_4: out    vl_logic_vector(1 downto 0);
+        ex_writeMem     : out    vl_logic_vector(1 downto 0);
+        ex_PCSrc        : out    vl_logic_vector(1 downto 0);
+        ex_readMem      : out    vl_logic_vector(2 downto 0);
+        ex_aluc         : out    vl_logic_vector(4 downto 0);
+        ex_rd           : out    vl_logic_vector(4 downto 0);
+        ex_rs1          : out    vl_logic_vector(4 downto 0);
+        ex_rs2          : out    vl_logic_vector(4 downto 0);
+        ex_pc           : out    vl_logic_vector(31 downto 0);
+        ex_rs1Data      : out    vl_logic_vector(31 downto 0);
+        ex_rs2Data      : out    vl_logic_vector(31 downto 0);
+        ex_imm32        : out    vl_logic_vector(31 downto 0)
+    );
+end id_ex;

@@ -1,0 +1,28 @@
+# ===== Vivado 生成物（可再生成，体积大）=====
+*.cache/
+*.runs/
+*.ip_user_files/
+*.sim/
+*.hw/
+*.Xil/
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.ltx
+*.rpt
+*.vcd
+*.wdb
+*.wcfg
+*.pb
+.Xil/
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== 系统 =====
+Thumbs.db
+desktop.ini
+.DS_Store
